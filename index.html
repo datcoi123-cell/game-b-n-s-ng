@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Snake Game</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="A beautiful neon snake game.">
+</head>
+<body>
+    <div class="game-wrapper">
+        <div class="ui-layer">
+            <h1 class="glow-text">NEON SNAKE</h1>
+            <div class="stats">
+                <div class="score-box">ĐIỂM: <span id="score">0</span></div>
+                <div class="score-box">CAO NHẤT: <span id="high-score">0</span></div>
+            </div>
+            <button id="start-btn" class="cyber-btn">BẮT ĐẦU</button>
+        </div>
+        <div class="canvas-container">
+            <canvas id="game-board" width="400" height="400"></canvas>
+            <div id="game-over" class="hidden">
+                <h2 class="glow-text-red">THUA RỒI</h2>
+                <p>ĐIỂM SỐ: <span id="final-score">0</span></p>
+                <button id="restart-btn" class="cyber-btn">CHƠI LẠI</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
